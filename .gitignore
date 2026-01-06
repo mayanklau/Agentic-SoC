@@ -1,0 +1,12 @@
+# Backend
+backend/.venv/
+backend/*.db
+backend/__pycache__/
+backend/**/__pycache__/
+
+# Frontend
+frontend/ai-sentinel-ui/node_modules/
+frontend/ai-sentinel-ui/.next/
+
+# OS
+.DS_Store
